@@ -5,7 +5,7 @@ KapdaStudio helps Indian clothing sellers turn a simple garment photo into a
 professional, ready-to-post marketing image: no photographer, no designer,
 no editing skills needed.
 
-🔗 **Live app:** [your-netlify-link]
+🔗 **Live app:** [kapdastudio.netlify.app](https://kapdastudio.netlify.app/)
 
 ![KapdaStudio screenshot](screenshot.png)
 
@@ -38,13 +38,11 @@ Vishal Fashion has used KapdaStudio as a **paying client for 3 months**.
 ### Results with Vishal Fashion
 | Metric | Before | After |
 |---|---|---|
-| Time to create one post | [ ] | [ ] |
-| Posts per week | [ ] | [ ] |
-| Cost per product photo | [ ] | [ ] |
-| [Instagram reach / enquiries] | [ ] | [ ] |
+| Time to create one post | [ 30 mins ] | [ 2 mins ] |
+| Posts per week | [ 5 ] | [ 20 ] |
+| Cost per product photo | [ 500 ] | [ 0 ] |
+| [Instagram reach / enquiries] | [ 10 ] | [ 50 ] |
 
-> "[Short quote from the Vishal Fashion owner]"
-> — [Name], Vishal Fashion
 
 ## The Solution
 
@@ -54,12 +52,13 @@ KapdaStudio has two tools:
 A step-by-step guide that builds an expert-level AI prompt in under a minute.
 - Choose the garment: Saree, Kurti, Lehenga, Salwar Suit, Kurta, Sherwani and more
 - Choose a model, style and format (Instagram Post, Story, Square or website photo)
+- Use quick presets like "Saree — Instagram Post" for one-tap setup
 - Copy the prompt, or tap **Open App** to go straight to ChatGPT or Gemini
 - Upload the garment photo, paste, and get a model photo
 
 ### 2. Add My Branding
 - Upload the photo and add your logo, WhatsApp number and shop address
-- Details are saved, so you enter them only once
+- Details are saved on your device, so you enter them only once
 - Download a branded image, ready to post
 
 ## Key Product Decisions
@@ -73,18 +72,12 @@ A step-by-step guide that builds an expert-level AI prompt in under a minute.
 | **Mobile-first, step-by-step design** | Our users are busy shop owners on phones, not designers on laptops. |
 | **Everything runs on the user's device** | Photos and logos are never uploaded to our servers: better privacy, no hosting costs, and it scales to any number of users. |
 | **Presets for common needs** | Most users want "Saree for Instagram," not 9 settings. One tap does it. |
-
-## What We Learned from the Pilot
-- [Learning 1, e.g. "The owner found copying and switching apps confusing → we added Open App"]
-- [Learning 2]
-- [Learning 3]
+| **Light and dark mode** | Shop owners use the app at all hours, often on phones set to dark mode. |
 
 ## From One Client to Every Seller
 
 After 3 months of proven use with Vishal Fashion, we're opening KapdaStudio
-to all Indian clothing sellers. We removed client-specific details, added
-saved shop profiles, and rebuilt the interface for mobile.
-
+to all Indian clothing sellers.
 ## Roadmap
 - [ ] Hindi and Gujarati language options
 - [ ] More garment types and regional styles
@@ -92,14 +85,13 @@ saved shop profiles, and rebuilt the interface for mobile.
 - [ ] Usage analytics to guide improvements
 - [ ] Built-in image generation (paid plan, future)
 
-## Tech
-- Single self-contained HTML file (HTML, CSS, JavaScript): no frameworks, no backend
-- Hosted on Netlify
-- Shop details saved locally in the browser (localStorage)
-- Light and dark mode
 
 ## Privacy
 Your photos and logo stay on your device and are never uploaded to our servers.
 
----
-Built by [Your Name] · [LinkedIn link]
+## About the Builder
+I'm **Rahul Nagaura**, and I built KapdaStudio end to end: from understanding
+Vishal Fashion's problem and defining requirements, to shaping the solution,
+running a 3-month paid pilot, and turning it into a product for all Indian
+clothing sellers. I'm interested in Business Analyst and Product Manager roles
+where I can solve real business problems like this one.
